@@ -1,0 +1,6 @@
+# dsh-workspace-dock bundle patch: one host row inserted over the web layer.
+# The plugin's browser half is the package's own ./client export (dsh.client);
+# the rail renders into the `sidebar.rail` slot patched into ui-layout.
+- insert:
+    - id: workspace-dock
+      name: 'dsh-workspace-dock'
